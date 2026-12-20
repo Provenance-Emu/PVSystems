@@ -63,6 +63,7 @@ public extension SystemIdentifier {
         case .Supervision: return 82
         case .Vectrex: return 69
         case .VirtualBoy: return 113
+        case .WiiU: return 0
         case .Wii: return 101
         case .WonderSwan: return 33
         case .WonderSwanColor: return 109
@@ -350,6 +351,7 @@ extension SystemIdentifier {
         case .TIC80:        return "TIC-80"
         case .Unknown:      return "Unknown"
         case .PC98:         return "NEC - PC-98"
+        case .WiiU:         return "Nintendo - Wii U"
         case .Wii:          return "Nintendo - Wii"
         case .ZXSpectrum:   return "Sinclair - ZX Spectrum"
         case ._3DS:         return "Nintendo - Nintendo 3DS"

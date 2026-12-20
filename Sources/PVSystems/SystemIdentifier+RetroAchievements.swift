@@ -77,7 +77,7 @@ public extension SystemIdentifier {
         case .PCECD: return 76
         case .AtariJaguarCD: return 77
         case .FDS: return 81
-        case .Atari8bit, .DOOM, .EP128, .Macintosh, .Music, .PalmOS, .PS3,
+        case .Atari8bit, .DOOM, .EP128, .Macintosh, .Music, .PalmOS, .PS3, .WiiU,
              .Quake, .Quake2, .RetroArch, .Unknown, .Wolf3D:
             return nil
         }

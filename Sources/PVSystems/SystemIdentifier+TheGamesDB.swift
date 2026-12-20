@@ -26,6 +26,7 @@ public extension SystemIdentifier {
         case 4936: self = .FDS         // Famicom Disk System
         case 4918: self = .VirtualBoy  // Nintendo Virtual Boy
         case 4957: self = .PokemonMini // Nintendo Pokémon Mini
+        case 38:  self = .WiiU
         case 9:   self = .Wii          // Nintendo Wii
 
         // Sega Systems
@@ -119,6 +120,7 @@ public extension SystemIdentifier {
         case .FDS: return 4936         // Famicom Disk System
         case .VirtualBoy: return 4918  // Nintendo Virtual Boy
         case .PokemonMini: return 4957 // Nintendo Pokémon Mini
+        case .WiiU: return 38
         case .Wii: return 9            // Nintendo Wii
 
         // Sega Systems
