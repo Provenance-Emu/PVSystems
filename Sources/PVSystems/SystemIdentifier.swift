@@ -80,6 +80,7 @@ import Foundation
     case Vectrex = "com.provenance.vectrex"
     case VirtualBoy = "com.provenance.vb"
     case Wii = "com.provenance.wii"
+    case WiiU = "com.provenance.wiiu"
     case Wolf3D = "com.provenance.wolf3d"
     case WonderSwan = "com.provenance.ws"
     case WonderSwanColor = "com.provenance.wsc"
@@ -158,7 +159,7 @@ import Foundation
         case .TIC80: true
         case .Vectrex: true
         case .VirtualBoy: false
-        case .Wii: true
+        case .Wii, .WiiU: true
         case .WonderSwan: false
         case .WonderSwanColor: false
         case .ZXSpectrum: true
@@ -223,7 +224,7 @@ import Foundation
         switch self {
         case .Atari2600, .Atari5200, .Atari7800, .AtariJaguar, .AtariJaguarCD, .AtariST, .Atari8bit, .Lynx:
             return "Atari"
-        case .NES, .SNES, .N64, .GameCube, .GB, .GBC, .GBA, .VirtualBoy, .PokemonMini, .FDS, .DS, ._3DS, .Wii:
+        case .NES, .SNES, .N64, .GameCube, .GB, .GBC, .GBA, .VirtualBoy, .PokemonMini, .FDS, .DS, ._3DS, .Wii, .WiiU:
             return "Nintendo"
         case .Genesis, .SegaCD, .MasterSystem, .GameGear, .Saturn, .Dreamcast, .SG1000, .Sega32X, .NAOMI, .NAOMI2:
             return "Sega"
@@ -348,6 +349,7 @@ import Foundation
         case .Supervision:   return "Supervision"
         case .TIC80:         return "TIC-80"
         case .Wii:           return "Wii"
+        case .WiiU:          return "Wii U"
         case .ZXSpectrum:    return "ZX Spectrum"
         case .CPS1:           return "CPS/1"
         case .CPS2:           return "CPS/2"
@@ -398,6 +400,8 @@ import Foundation
         case .DS:            return "NDS"
         case ._3DS:          return "3DS"
         case .PS2:           return "PS2"
+        case .PS3:           return "PS3"
+        case .WiiU:          return "WiiU"
         // Dreamcast + the Sega arcade boards all run on flycast, which has ONE
         // hardcoded BIOS convention (<system dir>/dc/), so they deliberately
         // share a single system directory. This also means naomi.zip is stored
@@ -447,6 +451,8 @@ import Foundation
         // awbios.zip) are all read from the core's "dc" subdirectory.
         case .Dreamcast, .NAOMI, .NAOMI2, .Atomiswave: return "dc"
         case .GameCube:      return "dolphin-emu"       // dolphin
+        case .WiiU:          return "Cemu"
+        case .PS3:           return "rpcs3"
         case .Wii:           return "dolphin-emu"       // dolphin
         case .DS:            return "melonds"           // melonDS
         case .N64:           return "Mupen64Plus-Next"  // mupen64plus-next

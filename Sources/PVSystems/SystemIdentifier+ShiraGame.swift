@@ -11,7 +11,7 @@ public extension SystemIdentifier {
 //        case .N64DD: return "NINTENDO_N64DD"
         case .GameCube: return "NINTENDO_GCN"
         case .Wii: return "NINTENDO_WII"
-//        case .WiiU: return "NINTENDO_WIIU"
+        case .WiiU: return "NINTENDO_WIIU"
         case .GB: return "NINTENDO_GB"
         case .GBC: return "NINTENDO_GBC"
         case .GBA: return "NINTENDO_GBA"
@@ -87,7 +87,7 @@ public extension SystemIdentifier {
         case "NINTENDO_N64DD": return .N64 //return .N64DD
         case "NINTENDO_GCN": return .GameCube
         case "NINTENDO_WII": return .Wii
-//        case "NINTENDO_WIIU": return .WiiU
+        case "NINTENDO_WIIU": return .WiiU
         case "NINTENDO_GB": return .GB
         case "NINTENDO_GBC": return .GBC
         case "NINTENDO_GBA": return .GBA
