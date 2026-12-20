@@ -451,7 +451,8 @@ import Foundation
         // awbios.zip) are all read from the core's "dc" subdirectory.
         case .Dreamcast, .NAOMI, .NAOMI2, .Atomiswave: return "dc"
         case .GameCube:      return "dolphin-emu"       // dolphin
-        case .WiiU:          return "cemu"
+        case .WiiU:          return "Cemu"
+        case .PS3:           return "rpcs3"
         case .Wii:           return "dolphin-emu"       // dolphin
         case .DS:            return "melonds"           // melonDS
         case .N64:           return "Mupen64Plus-Next"  // mupen64plus-next

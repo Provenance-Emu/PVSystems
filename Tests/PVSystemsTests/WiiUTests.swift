@@ -6,6 +6,7 @@ import Testing
     #expect(system == .WiiU)
     #expect(system?.manufacturer == "Nintendo")
     #expect(system?.systemName == "Wii U")
-    #expect(system?.retroArchSystemDirectoryName == "cemu")
+    #expect(system?.retroArchSystemDirectoryName == "Cemu")
     #expect(SystemIdentifier.PS3.systemDirectoryName == "PS3")
+    #expect(SystemIdentifier.PS3.retroArchSystemDirectoryName == "rpcs3")
 }
